@@ -31,9 +31,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## Training data
+## Training and validation data
 
-The recordings below were cut, resampled, changed in level and mixed to train the model. None of them is included in the product.
+The recordings below were cut, resampled, changed in level and mixed to train and validate the model. None of them is included in the product.
 
 - **Common Voice 17**, Mozilla, CC0 1.0.
 - **LibriTTS-R**, Koizumi et al., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), https://www.openslr.org/141/. Also the source of the crowd noise we made.
@@ -41,9 +41,9 @@ The recordings below were cut, resampled, changed in level and mixed to train th
 - **FSD50K**, Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font and Xavier Serra, https://doi.org/10.5281/zenodo.4060432. Clips under CC BY 3.0 and CC0 1.0.
 - **MUSAN**, David Snyder, Guoguo Chen and Daniel Povey, https://www.openslr.org/17/. Clips under CC BY 3.0 and in the public domain.
 - **Free Music Archive**, 61 tracks under CC BY 4.0, CC BY 3.0 and CC0 1.0.
-- **OpenSLR 28**, Tom Ko, Vijayaditya Peddinti, Daniel Povey, Michael Seltzer and Sanjeev Khudanpur, [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0), https://www.openslr.org/28/. Simulated rooms only.
+- **OpenSLR 28**, Tom Ko, Vijayaditya Peddinti, Daniel Povey, Michael Seltzer and Sanjeev Khudanpur, [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0), https://www.openslr.org/28/. Simulated rooms only. Paper: "A study on data augmentation of reverberant speech for robust speech recognition", ICASSP 2017.
 
-Every CC BY clip from FSD50K, MUSAN and the Free Music Archive is credited in [clarity-training-credits.csv](clarity-training-credits.csv).
+Every CC BY clip from FSD50K, MUSAN and the Free Music Archive is credited in [clarity-training-credits.txt](clarity-training-credits.txt). The file says for each clip whether it was used for training or validation.
 
 ## Sample recordings
 

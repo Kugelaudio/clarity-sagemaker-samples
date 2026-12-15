@@ -4,13 +4,15 @@ Clarity removes background noise from speech and keeps the voice, for live calls
 
 This repository has the sample files for the product on AWS Marketplace.
 
+The product is not available on AWS Marketplace yet.
+
 | File | What it is |
 |---|---|
 | [clarity-sample-notebook.ipynb](clarity-sample-notebook.ipynb) | Creates a GPU endpoint, cleans one file, runs one batch job and deletes what it created |
 | [samples/noisy.wav](samples/noisy.wav) | Sample input |
 | [samples/clean.wav](samples/clean.wav) | Sample output |
 | [clarity-third-party-notices.md](clarity-third-party-notices.md) | Third-party notices and credits |
-| [clarity-training-credits.csv](clarity-training-credits.csv) | The credit for every CC BY training clip |
+| [clarity-training-credits.txt](clarity-training-credits.txt) | The credit for every CC BY clip used for training or validation |
 
 ## Input and output
 
