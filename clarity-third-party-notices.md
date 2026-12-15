@@ -3,7 +3,7 @@
 ## Included components
 
 - **Mimi** by Kyutai, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **WavLM Base+** by Microsoft ([model](https://huggingface.co/microsoft/wavlm-base-plus)). Microsoft's model card links the [CC BY-SA 3.0 license](https://github.com/microsoft/UniSpeech/blob/main/LICENSE). Microsoft's [code repository](https://github.com/microsoft/unilm) states the MIT license.
+- **WavLM Base+** by Microsoft ([model](https://huggingface.co/microsoft/wavlm-base-plus)). Microsoft's model card links the [CC BY-SA 3.0 license](https://github.com/microsoft/UniSpeech/blob/main/LICENSE). Microsoft's [code repository](https://github.com/microsoft/unilm) states the MIT license. Nothing in our terms is meant to restrict the rights these licenses give you in the WavLM Base+ file. Microsoft's unchanged file is available at https://huggingface.co/microsoft/wavlm-base-plus/resolve/4c66d4806a428f2e922ccfa1a962776e232d487b/pytorch_model.bin
 - **Qwen3-TTS 12 Hz tokenizer** by the Qwen team, Alibaba Group, [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 - **flash-linear-attention** ([source](https://github.com/fla-org/flash-linear-attention)), adapted:
 
