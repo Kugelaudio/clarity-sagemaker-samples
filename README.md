@@ -4,8 +4,6 @@ Clarity removes background noise from speech and keeps the voice, for live calls
 
 This repository has the sample files for the product on AWS Marketplace.
 
-The product is not available on AWS Marketplace yet.
-
 | File | What it is |
 |---|---|
 | [clarity-sample-notebook.ipynb](clarity-sample-notebook.ipynb) | Creates a GPU endpoint, cleans one file, runs one batch job and deletes what it created |
