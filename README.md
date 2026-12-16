@@ -19,6 +19,10 @@ The product is not available on AWS Marketplace yet.
 - **Input:** a WAV file, 16-, 24- or 32-bit integer or 32-bit float, mono or stereo, 8 to 48 kHz. Content type `audio/wav`.
 - **Output:** a WAV file, mono, 16-bit, 24 kHz, as long as the input.
 
+## Price
+
+Live endpoints cost $0.002 per minute of audio. Each started minute counts as one unit; AWS calls that unit a request. A file of 3 seconds counts as 1, a file of 61 seconds as 2. Batch jobs are charged per hour. AWS charges you separately for the instance.
+
 ## Support
 
 hello@kugelaudio.com
